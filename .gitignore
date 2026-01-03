@@ -1,0 +1,10 @@
+venv
+
+.env
+.python-version
+
+CLAUDE.md
+SPEC.md
+
+data
+output
